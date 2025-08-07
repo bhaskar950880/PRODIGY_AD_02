@@ -25,7 +25,8 @@ class GamingToDoApp:
         self.root.title("🌌 Space Gaming To-Do List")
         self.root.geometry("600x600")
         self.root.resizable(False, False)
-
+                #bhaskar
+        
         # Canvas background for animation
         self.canvas = tk.Canvas(root, width=600, height=600, highlightthickness=0, bg="#0d0d0d")
         self.canvas.pack(fill=tk.BOTH, expand=True)
@@ -42,6 +43,9 @@ class GamingToDoApp:
                                     fg="#39ff14", bg="#0d0d0d")
         self.title_label.pack(pady=10)
 
+
+        #bhaskar
+        
         # Task List
         self.task_listbox = tk.Listbox(self.ui_frame, font=("Consolas", 14),
                                        bg="#1a1a1a", fg="#00ffcc", width=35, height=10,
@@ -74,7 +78,8 @@ class GamingToDoApp:
         task = simpledialog.askstring("Add Task", "Enter your task:", parent=self.root)
         if task:
             self.task_listbox.insert(tk.END, task)
-
+#bhaskar 
+    
     def edit_task(self):
         selected = self.task_listbox.curselection()
         if not selected:
@@ -91,6 +96,8 @@ class GamingToDoApp:
         if not selected:
             messagebox.showwarning("No Selection", "Please select a task to delete.")
             return
+
+        #bhaskar
         confirm = messagebox.askyesno("Delete Task", "Are you sure you want to delete this task?")
         if confirm:
             self.task_listbox.delete(selected)
